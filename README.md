@@ -10,7 +10,7 @@
 
 - 🌱 I’m a **Full Stack AI Web Developer**
 
-- 👯 I’m looking to work as **Web Developer**
+- 👯 I’m looking to work as **Software Engineer**
 
 <!-- - 👨‍💻 All of my projects are available at **[My Portfolio](https://shubhamsri.netlify.app/)** -->
 
