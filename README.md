@@ -1,16 +1,16 @@
 <a href="#"><img width="100%" height="auto" src="https://i.imgur.com/iXuL1HG.png" height="175px"/></a>
 
 <h1 align="center">Hi, I'm Madhu Singh</h1>
-<h3 align="center">I'm a Full Stack AI Developer with a passion for creating robust, scalable web applications. Proficient in both front-end and back-end technologies. Experienced in database management, API integration and deployment processes.</h3>
+<h3 align="center">I'm a Full Stack AI Software Engineer with a passion for creating robust, scalable web applications. Proficient in both front-end and back-end technologies. Experienced in database management, API integration and deployment processes.</h3>
 
 
 ## 🙋‍♂️ About Me
 
 - 🔭 I’m currently looking for the new role.
 
-- 🌱 I’m a **Full Stack AI Web Developer**
+- 🌱 I’m a **Full Stack AI Software Engineer**
 
-- 👯 I’m looking to work as **Software Engineer**
+- 👯 I’m looking to work as **Full Stack AI Software Engineer**
 
 <!-- - 👨‍💻 All of my projects are available at **[My Portfolio](https://shubhamsri.netlify.app/)** -->
 
