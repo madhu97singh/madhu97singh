@@ -22,7 +22,7 @@
 
 <p align="left">  
      <img src="https://img.shields.io/badge/php-red?style=for-the-badge&logo=php&logoColor=white" />&nbsp;&nbsp;
-      <img src="https://shields.io/badge/laravel-grey?&style=plastic&logo=laravel" />&nbsp;&nbsp;
+      <img src="https://img.shields.io/badge/laravel-grey?&style=for-the-badge&logo=laravel&logoColor=white" />&nbsp;&nbsp;
      <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />&nbsp;&nbsp;
     <img src="https://img.shields.io/badge/ReactJS-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />&nbsp;&nbsp;
     <img src="https://img.shields.io/badge/Redux-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" />&nbsp;&nbsp;
